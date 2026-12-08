@@ -1,0 +1,55 @@
+:root{font-family:"Segoe UI",Arial,sans-serif;color:#14251f;background:#f4f7f5;font-synthesis:none;text-rendering:optimizeLegibility}
+*{box-sizing:border-box}
+body{margin:0;min-width:320px;min-height:100vh;background:radial-gradient(circle at 90% 0,#e4f3eb 0,transparent 30%),#f4f7f5}
+button,input,select{font:inherit}
+button{border:0;border-radius:8px;padding:11px 16px;background:#156a4b;color:#fff;font-weight:700;cursor:pointer}
+button:hover{background:#0d573c}
+button:disabled{opacity:.6;cursor:wait}
+a{color:#176b4d;text-decoration:none}
+a:hover{text-decoration:underline}
+.container{max-width:1080px;margin:0 auto;padding:24px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:15px 20px;background:#fff;border:1px solid #e3ebe6;border-radius:14px;margin-bottom:32px;box-shadow:0 6px 24px #12301c0a}
+.brand{font-family:"Segoe UI",Arial,sans-serif;font-size:20px;font-weight:800;letter-spacing:-.7px;color:#16382b}
+.navLinks{display:flex;align-items:center;gap:19px}
+.accountName{color:#65736c;font-size:13px}
+.panel,.parcelCard,.hubCard{background:#fff;border:1px solid #e3ebe6;border-radius:16px;padding:28px;box-shadow:0 10px 30px #15352408}
+.authPanel,.formPanel{max-width:590px;margin:7vh auto}
+h1,h2,h3,p{margin-top:0}
+h1{font-family:"Segoe UI",Arial,sans-serif;font-size:34px;letter-spacing:-1.3px;margin-bottom:8px}
+h2{font-family:"Segoe UI",Arial,sans-serif}
+.muted{color:#6e7c75;line-height:1.55}
+.eyebrow{font-size:11px;font-weight:700;letter-spacing:1.5px;color:#20835e}
+form{max-width:100%;margin-top:24px}
+label{display:block;color:#40534a;font-size:14px;font-weight:600;margin:15px 0}
+input,select{display:block;width:100%;padding:12px 13px;margin-top:7px;background:#fff;border:1px solid #d5e0d9;border-radius:8px;color:#14251f;outline:none}
+input:focus,select:focus{border-color:#20835e;box-shadow:0 0 0 3px #20835e18}
+.estimate{padding:14px 0;color:#155f43;font-size:17px;font-weight:700}
+.demoBox{display:grid;gap:5px;margin-top:22px;padding:14px;background:#f5f8f6;border-radius:9px;color:#64736b;font-size:13px}
+.demoBox strong{color:#263d32}
+.textButton{margin-top:17px;padding:0;background:transparent;color:#176b4d}
+.textButton:hover{background:transparent;text-decoration:underline}
+.secondaryButton{background:#edf4ef;color:#226044;padding:9px 12px}
+.secondaryButton:hover{background:#dcebe1}
+.dangerButton{background:#fff0ee;color:#a33b2d;padding:8px 12px}
+.dangerButton:hover{background:#ffe0dc}
+.success{color:#187044}
+.error{color:#b42318}
+.pageHeading{display:flex;align-items:end;justify-content:space-between;margin-bottom:20px}
+.filterLabel{width:205px;margin:0}
+.parcelGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.parcelCard{padding:21px}
+.parcelCard p{margin:13px 0;color:#55645c}
+.cardTop{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.cardTop h3{margin:0;font-size:17px}
+.badge{display:inline-flex;align-items:center;border-radius:100px;padding:5px 10px;font-size:11px;font-weight:700;text-transform:capitalize}
+.blue{background:#e8f1ff;color:#2764ad}.orange{background:#fff0dd;color:#a75a0a}.purple{background:#f1eaff;color:#7041a1}.green{background:#e3f5e9;color:#287144}.grey{background:#edf0ee;color:#66716b}
+.expressTag{display:inline-block;margin-left:8px;padding:3px 6px;background:#fff1df;color:#a05213;border-radius:4px;font-size:9px;font-weight:800;letter-spacing:.6px}
+.hubList{display:grid;gap:12px;margin-top:22px}
+.hubCard{display:flex;justify-content:space-between;align-items:center;padding:18px 22px}
+.hubCard h2{margin-bottom:5px;font-size:18px}
+.hubCard p{margin:0;color:#77847d}
+.hubAction{display:flex;align-items:center;gap:12px}
+.emptyState{text-align:center;margin-top:18px;color:#718077}
+.loading{padding:25px;color:#52645a}
+.sectionHeading{margin-top:32px}
+@media(max-width:700px){.container{padding:14px}.navLinks{gap:10px;flex-wrap:wrap;justify-content:flex-end}.accountName{display:none}nav{padding:14px}.panel{padding:22px}.pageHeading{align-items:flex-start;gap:15px;flex-direction:column}.hubCard{align-items:flex-start;gap:14px;flex-direction:column}.hubAction{flex-wrap:wrap}h1{font-size:29px}}
