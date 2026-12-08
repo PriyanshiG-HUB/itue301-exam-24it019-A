@@ -9,6 +9,7 @@ import { requestLogger } from "./middleware/requestLogger.js";
 import { notFound } from "./middleware/notFound.js";
 import { errorHandler } from "./middleware/errorHandler.js";
 import { seedData } from "./seed/seedData.js";
+import { registerNotificationListener } from "./listeners/notificationListener.js";
 
 const app = express();
 
@@ -32,6 +33,7 @@ async function start() {
     const connection = await connectDB(config.mongoUri);
     console.log(`MongoDB connected: ${connection.name}`);
     await seedData();
+    registerNotificationListener();
     app.listen(config.port, () => {
       console.log(`${config.projectName} API listening on http://localhost:${config.port}`);
     });

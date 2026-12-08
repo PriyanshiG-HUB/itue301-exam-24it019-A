@@ -1,6 +1,7 @@
 import Customer from "../models/Customer.js";
 import Hub from "../models/Hub.js";
 import Parcel from "../models/Parcel.js";
+import parcelEvents from "../events/parcelEvents.js";
 
 const FLOW = ["booked", "in-transit", "out-for-delivery", "delivered"];
 
@@ -32,6 +33,11 @@ export async function bookParcel(req, res) {
     charge: calculateCharge(weightKg, serviceType)
   });
   res.status(201).json({ success: true, data: parcel });
+  parcelEvents.emit("parcel-booked", {
+    trackingId: parcel.trackingId,
+    destinationCity: parcel.destinationCity,
+    customerEmail: customer.email
+  });
 }
 
 export async function listMyParcels(req, res) {
