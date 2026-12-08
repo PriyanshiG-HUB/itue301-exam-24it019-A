@@ -8,6 +8,7 @@ import parcelRoutes from "./routes/parcelRoutes.js";
 import { requestLogger } from "./middleware/requestLogger.js";
 import { notFound } from "./middleware/notFound.js";
 import { errorHandler } from "./middleware/errorHandler.js";
+import { seedData } from "./seed/seedData.js";
 
 const app = express();
 
@@ -30,6 +31,7 @@ async function start() {
     if (!config.jwtSecret) throw new Error("JWT_SECRET must be configured in the environment");
     const connection = await connectDB(config.mongoUri);
     console.log(`MongoDB connected: ${connection.name}`);
+    await seedData();
     app.listen(config.port, () => {
       console.log(`${config.projectName} API listening on http://localhost:${config.port}`);
     });
